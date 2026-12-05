@@ -81,6 +81,9 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 **Figure 4:** Full wave bridge rectifier with filter
 <img width="1280" height="417" alt="WhatsApp Image 2026-12-05 at 10 20 02 PM" src="https://github.com/user-attachments/assets/69754cce-27a5-4441-b993-d0ba3f841b63" />
+
+<img width="1280" height="860" alt="WhatsApp Image 2026-12-05 at 10 27 52 PM" src="https://github.com/user-attachments/assets/687aa851-0d82-4ae4-ad10-b23a68a2b4b5" />
+
 ###
 
 ## SIMULATION AND WAVEFORMS USING PROTEUS
